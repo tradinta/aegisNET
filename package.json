@@ -1,0 +1,12 @@
+{
+  "name": "asset-forge-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "test:contracts": "npm run test --workspace=packages/contracts",
+    "dev:web": "npm run dev --workspace=packages/web"
+  }
+}
